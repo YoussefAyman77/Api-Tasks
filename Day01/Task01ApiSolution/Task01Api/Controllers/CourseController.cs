@@ -58,8 +58,6 @@ namespace Task01Api.Controllers
         {
             _context.Add(Crs);
             _context.SaveChanges();
-            // Res : URL , obj itself
-            // return Created();
             return CreatedAtAction(nameof(getById), new { id = Crs.Id }, Crs);
         }
 
